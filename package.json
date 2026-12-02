@@ -43,7 +43,7 @@
     "@playwright/test": "1.65.1",
     "@tanstack/react-query-devtools": "5.108.4",
     "@tanstack/react-router-devtools": "1.167.4",
-    "@tanstack/router-vite-plugin": "1.167.49",
+    "@tanstack/router-vite-plugin": "1.167.50",
     "@total-typescript/ts-reset": "0.6.1",
     "@types/bun": "1.4.5",
     "@types/react": "19.3.3",
