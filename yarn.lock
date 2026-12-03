@@ -705,10 +705,10 @@
   dependencies:
     "@iconify/types" "*"
 
-"@iconify-json/lucide@1.2.161":
-  version "1.2.161"
-  resolved "https://registry.yarnpkg.com/@iconify-json/lucide/-/lucide-1.2.161.tgz#afa08e5804b133fc0860bd54fd1f650e83e7d249"
-  integrity sha512-vqnIm6PfUnSnfD1boZSS74iJbYOL+ckFczHNIGFKUQTIynz7E4RH8szrehBPjGIUe1SioCaXsRNgnamDeSAmDg==
+"@iconify-json/lucide@1.2.162":
+  version "1.2.162"
+  resolved "https://registry.yarnpkg.com/@iconify-json/lucide/-/lucide-1.2.162.tgz#4dd4c7607691c1860f633d36aebc888527c14ace"
+  integrity sha512-j3aI5VOvgf/qzKHDG8/UVnQSl9Id6FhZ/PoN8DpYAiRQwUM7r3z69lJCpniRivsz1LAoWYJVI5OIBmw9GmHNrQ==
   dependencies:
     "@iconify/types" "*"
 
@@ -1456,10 +1456,10 @@
   resolved "https://registry.yarnpkg.com/@tanstack/router-devtools-core/-/router-devtools-core-1.168.4.tgz#ca5d0385960697826d7f2137b0a1a986ccac5926"
   integrity sha512-n1QXJohfsgRK4798lO5X8V00vnbKE5LzKj60mXWrR4pL94HZB7IBr+4BCDDAciUoaIya6pi40zdAAxLfyFc4gw==
 
-"@tanstack/router-generator@1.168.0":
-  version "1.168.0"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-generator/-/router-generator-1.168.0.tgz#0b2a01767246cffccf94aad8273ede128ee721c9"
-  integrity sha512-Ty3y1g96Nq4yMojTH+OTgRFp0oa14LBKhiDW8+SrsdgW2mCpPRzZ8Ix7jjztxmkS8O+AKc2WaLkSskGUe3oEDQ==
+"@tanstack/router-generator@1.169.0":
+  version "1.169.0"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-generator/-/router-generator-1.169.0.tgz#311e6e29fed2f93de1df264dbeb33d7ef6ea4ec5"
+  integrity sha512-M/ihGpncR+lngaePkk3LNA4fJFPWyfOaz/apRC7Um9QoE6rTgVBq4Tnj0q1ePBzXLUQ53gvvU5rgeDd9R32e0w==
   dependencies:
     "@babel/types" "^7.29.8"
     "@tanstack/router-core" "1.171.39"
@@ -1470,16 +1470,16 @@
     prettier "^3.9.6"
     zod "^4.5.4"
 
-"@tanstack/router-plugin@1.169.0":
-  version "1.169.0"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-plugin/-/router-plugin-1.169.0.tgz#a5d2ef2e98dadc47b10e156583c53d4ba28519c8"
-  integrity sha512-aulFJmvW/rN5zQg/IM1Z5iUueX9dnYjBKxNpFWstpHxbatdlRlEwtSrc57VlBmfzRuckVxpZLi6wH3O40DMLgw==
+"@tanstack/router-plugin@1.170.0":
+  version "1.170.0"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-plugin/-/router-plugin-1.170.0.tgz#a627d7df3d289fce22294db0d28830e5855ecf27"
+  integrity sha512-F5+NputdOEdh3hGGc8bUpBTROcIM9Gx17gS4yP9OVN3eP/nfed5R1ZH75Vusutg1i6JgD8l7Pe1X4Zf8eACoGg==
   dependencies:
     "@babel/core" "^7.29.7"
     "@babel/template" "^7.29.7"
     "@babel/types" "^7.29.8"
     "@tanstack/router-core" "1.171.39"
-    "@tanstack/router-generator" "1.168.0"
+    "@tanstack/router-generator" "1.169.0"
     "@tanstack/router-utils" "1.163.0"
     chokidar "^5.0.0"
     unplugin "^3.5.0"
@@ -1499,12 +1499,12 @@
     pathe "^2.0.3"
     tinyglobby "^0.2.17"
 
-"@tanstack/router-vite-plugin@1.167.49":
-  version "1.167.49"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-vite-plugin/-/router-vite-plugin-1.167.49.tgz#f5eae7f5b4f956f427c94f6da0f1d3366347c014"
-  integrity sha512-IzC3lu82ARAmOtsV7VWg6MBk8iCY8LJmtRWfgzZmk3BGvxuSXrWLoHqu8iwnJeN8tA5PyPDwpJDfq2K3ueQixw==
+"@tanstack/router-vite-plugin@1.167.50":
+  version "1.167.50"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-vite-plugin/-/router-vite-plugin-1.167.50.tgz#84fe63506d0443dace182dec206b139f740e4163"
+  integrity sha512-Qxm3NCgD9DMVAH7jffEVFsLcW4m5+DRltHu6Be3JVLiSnE/ZAoSy3dY9fiqBIenT4GvbgV2SNNqGgsuYaMA/Jg==
   dependencies:
-    "@tanstack/router-plugin" "1.169.0"
+    "@tanstack/router-plugin" "1.170.0"
 
 "@tanstack/solid-virtual@^3.13.52":
   version "3.13.53"
