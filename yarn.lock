@@ -1381,38 +1381,33 @@
   dependencies:
     remove-accents "0.5.0"
 
-"@tanstack/query-core@5.108.8":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.8.tgz#9d1cd62c35a9ff1f63acbc3ce5c6913ce73b5ed4"
-  integrity sha512-oApytzRNEEVTo+dA+a0vWyhFyQ5ohCo/4en6mSbm6pAdfB1jt2UAlIndfQXdaIyiup9RC8c5kd7UoRzQqQWUkQ==
-
 "@tanstack/query-core@5.108.9":
   version "5.108.9"
   resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.9.tgz#52e7004e32025bfd2419d5e4c48cff9066c5ee5f"
   integrity sha512-ymbA7PTXmWQPAxCnw6FyOzsQuUQih6RbA0SE3hUIVitjIbgR0uni2RBg/hmCs5TiPJlQTidtDfwK6DRUrb7zRw==
 
-"@tanstack/query-devtools@5.108.8":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-devtools/-/query-devtools-5.108.8.tgz#a84fee920cd8f28e67719e8b48f8f38fc10f80a2"
-  integrity sha512-Ft/tgz0+bGs4EOHFrYqLNRIQYF8keDJ8AXfLcYVCSz8XIGj9kj5ay5IDKy4dpUPkGIUrqZePVoGWO7ifLgJ/Pg==
+"@tanstack/query-devtools@5.108.9":
+  version "5.108.9"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-devtools/-/query-devtools-5.108.9.tgz#de0457a722dae5c283111b71021a774697fd3ff1"
+  integrity sha512-cEFjN67tCiIZnEZF+DxtBJPzcgmbkoC4MTe841uyyTsEAbeY2XvPNc808oUETRsLXLrOCSOsVe5P5MyU/TXakA==
   dependencies:
     "@kobalte/core" "^0.13.14"
     "@solid-primitives/keyed" "^1.5.3"
     "@solid-primitives/resize-observer" "^2.2.0"
     "@solid-primitives/storage" "^1.3.11"
     "@tanstack/match-sorter-utils" "^9.1.2"
-    "@tanstack/query-core" "5.108.8"
+    "@tanstack/query-core" "5.108.9"
     "@tanstack/solid-virtual" "^3.13.52"
     solid-js "^1.9.20"
     solid-transition-group "^0.2.3"
     superjson "^2.2.6"
 
-"@tanstack/react-query-devtools@5.108.8":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query-devtools/-/react-query-devtools-5.108.8.tgz#09312163ae3de5d6cd28f0c9cab3f22a8c3bda9c"
-  integrity sha512-PnPoMT6en+ZF0xGvpOWwXNaFlWlP56FBUychXbhisXg3BG9ZEEX6LYivMZXVEiMtDxFdytSeTBj1+iRRnuNCIQ==
+"@tanstack/react-query-devtools@5.108.9":
+  version "5.108.9"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query-devtools/-/react-query-devtools-5.108.9.tgz#4dc02dcd3da203adc2c695bb34c21389b8d805aa"
+  integrity sha512-beqxNtVyCv5BkairWsNS8moazD0KfgiVjehbviAeYjJq2xmDjP/8p2JEFfPI7kUXFk4c5JgmDYvyPzyDGF+8yg==
   dependencies:
-    "@tanstack/query-devtools" "5.108.8"
+    "@tanstack/query-devtools" "5.108.9"
 
 "@tanstack/react-query@5.108.9":
   version "5.108.9"
@@ -1582,12 +1577,12 @@
   dependencies:
     tslib "^2.4.0"
 
-"@types/bun@1.4.5":
-  version "1.4.5"
-  resolved "https://registry.yarnpkg.com/@types/bun/-/bun-1.4.5.tgz#2806d63acd19367461a591d4d4d9f3d1f529b5c1"
-  integrity sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q==
+"@types/bun@1.5.0":
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/@types/bun/-/bun-1.5.0.tgz#dd2c2632def838f44e072f47fc248ba02d122490"
+  integrity sha512-0M9ZFP/obsQnRCvch2JAtu4i4NOCs3Joij6C/vIeAnAql2Af90NZbgrFIOY/5KCZPQ0ModYyEfF6iCD95zsawQ==
   dependencies:
-    bun-types "1.4.5"
+    bun-types "1.5.0"
 
 "@types/chai@^5.2.2":
   version "5.2.2"
@@ -2236,10 +2231,10 @@ builtin-modules@^5.0.0:
   resolved "https://registry.yarnpkg.com/builtin-modules/-/builtin-modules-5.0.0.tgz#9be95686dedad2e9eed05592b07733db87dcff1a"
   integrity sha512-bkXY9WsVpY7CvMhKSR6pZilZu9Ln5WDrKVBUXf2S443etkmEO4V58heTecXcUIsNsi4Rx8JUO4NfX1IcQl4deg==
 
-bun-types@1.4.5:
-  version "1.4.5"
-  resolved "https://registry.yarnpkg.com/bun-types/-/bun-types-1.4.5.tgz#61ea56d313ebfa4a399334c6ddc34cd79dc54488"
-  integrity sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg==
+bun-types@1.5.0:
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/bun-types/-/bun-types-1.5.0.tgz#a2fcfa4552fd732423a4503c519d3735249e877e"
+  integrity sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w==
   dependencies:
     "@types/node" "*"
     undici-types "*"
@@ -3089,10 +3084,10 @@ globrex@^0.1.2:
   resolved "https://registry.yarnpkg.com/globrex/-/globrex-0.1.2.tgz#dd5d9ec826232730cd6793a5e33a9302985e6098"
   integrity sha512-uHJgbwAMwNFf5mLst7IWLNg14x1CkeqglJb/K3doi4dw6q2IvAAmM/Y81kevy83wP+Sst+nutFTYOGg3d1lsxg==
 
-globster@^1.0.1:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/globster/-/globster-1.0.1.tgz#6b3f1d79df25695d77e3be8bd5f518c19b495d9e"
-  integrity sha512-vQKXkjX2W/gG5tm4ONpQTQe/7kDnij4Zb7M+QD7px80jVo9xZLwep2jz3UuYvY18WrsJkzKPGafp1nvwshe/0w==
+globster@^1.0.2:
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/globster/-/globster-1.0.2.tgz#e1b04dafbbe926fd26ac9b4c5b43d755790da5d8"
+  integrity sha512-v8H9jN8c5LfRsefPOHfLctPjjH1+HpsdF+p0GrhuCC7Nnk/Ha51m1+xto9oB172tWyVyQB/1AzucWwVXW7FTwA==
   dependencies:
     picomatch "^4.0.7"
 
@@ -3278,14 +3273,14 @@ keyv@^5.6.0:
   dependencies:
     "@keyv/serialize" "^1.1.1"
 
-knip@6.56.2:
-  version "6.56.2"
-  resolved "https://registry.yarnpkg.com/knip/-/knip-6.56.2.tgz#70708a3225b51b3110dc67e17e919229b75dc1c6"
-  integrity sha512-N20BDG8LLMj8x6KdNuEmzvXvYyJO/iEeCjNwcbt4SZ4Elx3ziWPrwqwtVpoXCssAi5sqdoM+8GD3FRZyPqLjJw==
+knip@6.57.0:
+  version "6.57.0"
+  resolved "https://registry.yarnpkg.com/knip/-/knip-6.57.0.tgz#36639a878abd19325df555eccbb92df0c8d4b9d4"
+  integrity sha512-F/cqjUy10RKqdWN241Qx4CGNmifNr+Evk7NKp9fO8dLfTOjVqjfkpzZdzMdvkObHD+wtc1kvjP/HXCT6WLzXog==
   dependencies:
     formatly "^0.12.3"
     get-tsconfig "4.14.7"
-    globster "^1.0.1"
+    globster "^1.0.2"
     jiti "^2.7.0"
     oxc-parser "^0.162.0"
     oxc-resolver "11.25.0"
