@@ -1374,6 +1374,11 @@
   resolved "https://registry.yarnpkg.com/@tanstack/history/-/history-1.162.5.tgz#967cb42b2e33fb1a45cb6d17a561c9223567a0f3"
   integrity sha512-w1+YvwmTkwt5n8yUqEH3IWZ9DsmorCZW/EQ3KYHnqEgIkOZpH54NvW6/Epq3Dzb8H0ifIeYX8PExvrNLIH5FIA==
 
+"@tanstack/history@1.162.6":
+  version "1.162.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/history/-/history-1.162.6.tgz#a5007a68753eebb57aab6ccb201a99d2e36a2a02"
+  integrity sha512-2OhfbIrTd4op25wMunjAIqdBpTzcI5aBMy95x+5XdRJdtqKcP2/M/A0ODKmcfCz7GriNsOX24UYt2zK3qJY+0A==
+
 "@tanstack/match-sorter-utils@^9.1.2":
   version "9.1.2"
   resolved "https://registry.yarnpkg.com/@tanstack/match-sorter-utils/-/match-sorter-utils-9.1.2.tgz#88734bc01787175e28a4f5cc58775f0f5783c630"
@@ -1416,12 +1421,12 @@
   dependencies:
     "@tanstack/query-core" "5.108.9"
 
-"@tanstack/react-router-devtools@1.167.5":
-  version "1.167.5"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-router-devtools/-/react-router-devtools-1.167.5.tgz#83669daa42639fb2ca0339687e924e8a1eb3b61a"
-  integrity sha512-holkDVY2mdkxHFFTQZnQFi5qwN17RRZWX0806N1lzLzF7k/IYM+GtIQeIjQZlqpm+s3+nf4HxVfs89M5tr5yoQ==
+"@tanstack/react-router-devtools@1.167.7":
+  version "1.167.7"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-router-devtools/-/react-router-devtools-1.167.7.tgz#c037cabdfaa15982bc16f0615138ca5c13c83c33"
+  integrity sha512-BNC1NMLCmqpW5Mz8PalgT48gtPxCgIOKwPlU2k9CmLreUrXRxvIqDf61T/JH0gSZUMhJ4hXa9YqRhk+xH/D47g==
   dependencies:
-    "@tanstack/router-devtools-core" "1.168.5"
+    "@tanstack/router-devtools-core" "1.168.7"
 
 "@tanstack/react-router@1.171.0":
   version "1.171.0"
@@ -1451,44 +1456,55 @@
     seroval "^1.6.7"
     seroval-plugins "^1.6.7"
 
-"@tanstack/router-devtools-core@1.168.5":
-  version "1.168.5"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-devtools-core/-/router-devtools-core-1.168.5.tgz#88294fc9606f82881a19129b217f295605fdae10"
-  integrity sha512-EfWRt1AQy5Xo3iol96UICKsno7DWa+X22zODnIe8ilPJWALWRKQuXlHA2UIGUyJG4qhmOsGlQp9SkIcKRlzI1Q==
+"@tanstack/router-core@1.173.1":
+  version "1.173.1"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-core/-/router-core-1.173.1.tgz#fb21fcc7cddc253f249eda42c5aa87f9859d9033"
+  integrity sha512-uJQOdhqgIXGNFr2Z3f6GrW4vOPIqjiPKokn8oHXN3rERsedCHUxUDUkKYC26T73yC6+ZN3MAgUgZBGvMIF0jng==
+  dependencies:
+    "@tanstack/history" "1.162.6"
+    cookie-es "^3.0.0"
+    isbot "^5.1.22"
+    seroval "^1.8.3"
+    seroval-plugins "^1.8.0"
 
-"@tanstack/router-generator@1.169.1":
-  version "1.169.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-generator/-/router-generator-1.169.1.tgz#1048d2733d60058411b618ea0a309f1adda56f43"
-  integrity sha512-g7yGT4Ml7CkjQ08+Ve430xgTzwYJne1dZI/B7L1lXyrniGNeYP8XANebX1SYBh68P4uYEJH/FNPULPxwkURxQQ==
+"@tanstack/router-devtools-core@1.168.7":
+  version "1.168.7"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-devtools-core/-/router-devtools-core-1.168.7.tgz#1de1947ac9cb0a44964089af66df6551c7ede663"
+  integrity sha512-JULQNL/iDYYa9HuqxS/8H3d7XbENJkFfoIhWUWBqJhlUJ18+t13p5gI9cE/YAVfg2D9C3vNYGNtxlar7b0nAKg==
+
+"@tanstack/router-generator@1.169.3":
+  version "1.169.3"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-generator/-/router-generator-1.169.3.tgz#621523b03015bf7ab80bec52bf24c189f21d17ba"
+  integrity sha512-JQ192edrKiiB6RFv0Cxqez2HZAGDxngNr1bF9NUF+uOmBZLvItK95TraYCIW51hOLw19h/PJjA4m9hRB2YXOpw==
   dependencies:
     "@babel/types" "^7.29.8"
-    "@tanstack/router-core" "1.172.0"
-    "@tanstack/router-utils" "1.163.0"
-    "@tanstack/virtual-file-routes" "1.162.0"
+    "@tanstack/router-core" "1.173.1"
+    "@tanstack/router-utils" "1.163.1"
+    "@tanstack/virtual-file-routes" "1.162.1"
     jiti "^2.7.0"
     magic-string "^0.30.21"
     prettier "^3.9.6"
     zod "^4.5.4"
 
-"@tanstack/router-plugin@1.170.1":
-  version "1.170.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-plugin/-/router-plugin-1.170.1.tgz#5cceed6540fbdc29806192740833de95f84e2db9"
-  integrity sha512-4NXfe8XVgpYaKf68nxDkTDZS0xP2/TkjwGdkA+Y9tb4n55JBi2P/aA2cNwFinmNiykH1Qt3PrP2WcJPDaSdbww==
+"@tanstack/router-plugin@1.170.3":
+  version "1.170.3"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-plugin/-/router-plugin-1.170.3.tgz#687eb6a4bad7c9cdebaf11806c626bfcc6aff2bd"
+  integrity sha512-gPYV1Z0yJVRsedctIBWGgdrRag4/bJHoC5aOy84KVrrbLJLmzmoR9Eesz3XVoioUOfHD1XRd9PoWsAOj8mvFmg==
   dependencies:
     "@babel/core" "^7.29.7"
     "@babel/template" "^7.29.7"
     "@babel/types" "^7.29.8"
-    "@tanstack/router-core" "1.172.0"
-    "@tanstack/router-generator" "1.169.1"
-    "@tanstack/router-utils" "1.163.0"
+    "@tanstack/router-core" "1.173.1"
+    "@tanstack/router-generator" "1.169.3"
+    "@tanstack/router-utils" "1.163.1"
     chokidar "^5.0.0"
     unplugin "^3.5.0"
     zod "^4.5.4"
 
-"@tanstack/router-utils@1.163.0":
-  version "1.163.0"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-utils/-/router-utils-1.163.0.tgz#86cc9af88ead303f568358e53f036c2f8acfa95b"
-  integrity sha512-OMeFv8aRwk9Xtf3JhRmQrjtMxCj7qqfnsueASuL8xUgItoblIL9eCIyt4Zv0hk3LBp/s7NqviZgQhiAfDhJb/A==
+"@tanstack/router-utils@1.163.1":
+  version "1.163.1"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-utils/-/router-utils-1.163.1.tgz#f9bc6d0df409c25306cc72250654d4a87d89c12b"
+  integrity sha512-R5ONt9M0wl82+pZSJq9yG7eHT3lH9D/DpVCYD8Xbu6ca2TgGKGWjmKGB1TgEYXK5eYxVEdPwW0xvagx1hxZ61A==
   dependencies:
     "@babel/generator" "^7.29.8"
     "@babel/parser" "^7.29.8"
@@ -1499,12 +1515,12 @@
     pathe "^2.0.3"
     tinyglobby "^0.2.17"
 
-"@tanstack/router-vite-plugin@1.167.51":
-  version "1.167.51"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-vite-plugin/-/router-vite-plugin-1.167.51.tgz#2aade8b861adfafb23ba2d48b938ca8c3dd7dcee"
-  integrity sha512-1n/T35dNJ1ATYXl25zMxY2ZZPVetrZWA/LyCAt0JZVNcnfPlvxfcg+OGbet4DJ12w6Qu8uI7Q+UIJ2D1Peq2Hw==
+"@tanstack/router-vite-plugin@1.167.53":
+  version "1.167.53"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-vite-plugin/-/router-vite-plugin-1.167.53.tgz#b793be09b5bcd95557c1849f93596a2bbae3bff2"
+  integrity sha512-00edGfOUTAy8z/t+d3gouYol5BbYfl5uPR9UFpMUaLc6UP41lqZ5QTty1g1sb0et/AmAtYEbZr5w4t3GPZvvwg==
   dependencies:
-    "@tanstack/router-plugin" "1.170.1"
+    "@tanstack/router-plugin" "1.170.3"
 
 "@tanstack/solid-virtual@^3.13.52":
   version "3.13.53"
@@ -1523,10 +1539,10 @@
   resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.19.11.tgz#089fd1a9a92503f8f2329c7e48ceb84178726fc1"
   integrity sha512-/5iHb0RHBvj8Di59FDs4ESNm45jls33aZAi4zccVXZjc/6ZvwQP6nzEYeT6weXjTf9E6/vrp2JhYWRyO+ZP13A==
 
-"@tanstack/virtual-file-routes@1.162.0":
-  version "1.162.0"
-  resolved "https://registry.yarnpkg.com/@tanstack/virtual-file-routes/-/virtual-file-routes-1.162.0.tgz#d2dfa1c98aab0236d2cef25b3938b59a247a8acd"
-  integrity sha512-uhOeFyxLcU41HzvrxsGpiWdcMbScY1EDgbZ5K7DVRMYInbLYWAC0EA/kx9wXAoSM8q82bUG2hRl8+EAjE6XAbA==
+"@tanstack/virtual-file-routes@1.162.1":
+  version "1.162.1"
+  resolved "https://registry.yarnpkg.com/@tanstack/virtual-file-routes/-/virtual-file-routes-1.162.1.tgz#7dfc9dc51b8e5480c14bc770e2b484ba2d0c9209"
+  integrity sha512-Hg01RhU1g50m5mYV73M5lBOjrbo2qh5Pofg5BZv40q3ibIPjWeKDXO3rFqFkPLJ455PTS547K6w9q6ci967R9g==
 
 "@total-typescript/ts-reset@0.6.1":
   version "0.6.1"
@@ -3004,14 +3020,14 @@ flatted@^3.4.2, flatted@^3.4.4:
   resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.4.4.tgz#aeeca2a506303f0cee61c59e6c9f2a88d2f29fc6"
   integrity sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q==
 
-formatly@^0.12.3:
-  version "0.12.3"
-  resolved "https://registry.yarnpkg.com/formatly/-/formatly-0.12.3.tgz#cae302df25e23697053e60bd23a2eefbdc870d7e"
-  integrity sha512-jGtjZLVw6OXvfwqxrxYBc+x+CxmOcMT/KjZagmkrYCQTEtQxJPablRqZPFSNq75drNsHsadjb1djIsE9KE705w==
+formatly@^0.14.0:
+  version "0.14.1"
+  resolved "https://registry.yarnpkg.com/formatly/-/formatly-0.14.1.tgz#0ae39c553c65632d9bb761098e41a0502059aca4"
+  integrity sha512-4JWAuOhSHsXsmi+GSDjXmCzefEdX7uW2VwIcbREqalZYeVeOSwoE+ZkTyWzXHQnFdUt6muOlcrrRhUCUYeaCXA==
   dependencies:
     fd-package-json "^2.0.0"
     package-manager-detector "^1.8.0"
-    parse-standard-args "^0.3.0"
+    parse-standard-args "^0.6.0"
     tinyexec "^1.3.1"
     zod "^4.2.0"
 
@@ -3033,10 +3049,10 @@ gensync@^1.0.0-beta.2:
   resolved "https://registry.yarnpkg.com/gensync/-/gensync-1.0.0-beta.2.tgz#32a6ee76c3d7f52d46b2b1ae5d93fea8580a25e0"
   integrity sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==
 
-get-tsconfig@4.14.7, get-tsconfig@^4.10.1, get-tsconfig@^4.8.1:
-  version "4.14.7"
-  resolved "https://registry.yarnpkg.com/get-tsconfig/-/get-tsconfig-4.14.7.tgz#bc56d126392329319f2b1dd761305db0fd9f6a48"
-  integrity sha512-uT5DTS9DxGH3MRSl+tqgUAeHHOG9eiJQQS6U3fWoP3W2o3qeo8EZTGXVy97+/0RGZTykasxCr2coaVs/vGsujA==
+get-tsconfig@4.14.8, get-tsconfig@^4.10.1, get-tsconfig@^4.8.1:
+  version "4.14.8"
+  resolved "https://registry.yarnpkg.com/get-tsconfig/-/get-tsconfig-4.14.8.tgz#ee26fd980e6f26a0249f2f1329d9de358a0dce2b"
+  integrity sha512-aqQA2jGYL4N1yJe7hVWK/XqClvOfnRf5xfUU/cvML3TSVv57LBHrpJmFjnH/6WjNYY8K94nwD51VdtpSmIAfLg==
   dependencies:
     resolve-pkg-maps "^1.0.0"
 
@@ -3273,13 +3289,13 @@ keyv@^5.6.0:
   dependencies:
     "@keyv/serialize" "^1.1.1"
 
-knip@6.57.0:
-  version "6.57.0"
-  resolved "https://registry.yarnpkg.com/knip/-/knip-6.57.0.tgz#36639a878abd19325df555eccbb92df0c8d4b9d4"
-  integrity sha512-F/cqjUy10RKqdWN241Qx4CGNmifNr+Evk7NKp9fO8dLfTOjVqjfkpzZdzMdvkObHD+wtc1kvjP/HXCT6WLzXog==
+knip@6.58.0:
+  version "6.58.0"
+  resolved "https://registry.yarnpkg.com/knip/-/knip-6.58.0.tgz#193e71c0bd9300504b86939dc5353a7ccda5c801"
+  integrity sha512-8nsR2coSp3AS4uFclRFVX5DOAS3Fi9SFhPUj3ztW2M+xKzfVP7xXqx9drWlcOFj9hLACQt6rhVtmcjCiiGIHpg==
   dependencies:
-    formatly "^0.12.3"
-    get-tsconfig "4.14.7"
+    formatly "^0.14.0"
+    get-tsconfig "4.14.8"
     globster "^1.0.2"
     jiti "^2.7.0"
     oxc-parser "^0.162.0"
@@ -3691,10 +3707,10 @@ parse-imports-exports@^0.2.4:
   dependencies:
     parse-statements "1.0.11"
 
-parse-standard-args@^0.3.0:
-  version "0.3.0"
-  resolved "https://registry.yarnpkg.com/parse-standard-args/-/parse-standard-args-0.3.0.tgz#13671a12709574d629f65551512d7c3586722b0d"
-  integrity sha512-SH663jox6V7vxSZgroZJw9DgvSbcNHWOnjHjgvsPyj0/+OIbFraNJyDQbA+ATaAUIi0OGAmV27bIGUgcAEM41g==
+parse-standard-args@^0.6.0:
+  version "0.6.0"
+  resolved "https://registry.yarnpkg.com/parse-standard-args/-/parse-standard-args-0.6.0.tgz#a05634121a7dc94c2e792390db29e84ddbf9f8fd"
+  integrity sha512-2fFKoQGwUKj78wdv8hIR3xGXVMqDW6hwdLts7rZXn5dcpmFu1VAYAqDYOYutcDyRR6EFhFWk51UpZJ1PiO6U/A==
   dependencies:
     "@standard-schema/spec" "^1.1.0"
 
@@ -4008,6 +4024,11 @@ seroval-plugins@^1.6.7:
   resolved "https://registry.yarnpkg.com/seroval-plugins/-/seroval-plugins-1.6.8.tgz#3187b90331153472bdba83da5be63912e14cd2ac"
   integrity sha512-N7mWAMydj89EnYTHtRpS3LBrAz3J9O6oVrqpuXuvlAHfAUG8WEKqtbAd7SBiJNY5NfCAFhSdyAh7wI4Shjqy4g==
 
+seroval-plugins@^1.8.0:
+  version "1.9.4"
+  resolved "https://registry.yarnpkg.com/seroval-plugins/-/seroval-plugins-1.9.4.tgz#caae2ce545cc0cff42b5b562819a80fc4fda8a1e"
+  integrity sha512-+jArv9SjFOmQ8zs+43Hq4RJy4II6vp3y9/dgLOn6Ko2LxJZE5VBlDCL+CF/uQd+TOkckqLy+eXaIMuVRA6i3eA==
+
 seroval-plugins@~1.6.8:
   version "1.6.12"
   resolved "https://registry.yarnpkg.com/seroval-plugins/-/seroval-plugins-1.6.12.tgz#a8f6013fc0fb68f797f53cde12deb25c3e9fbfee"
@@ -4017,6 +4038,11 @@ seroval@^1.6.7:
   version "1.6.8"
   resolved "https://registry.yarnpkg.com/seroval/-/seroval-1.6.8.tgz#916c4a293cfadcd9e0efdb73a8bfbe061f81866b"
   integrity sha512-HlSgSAkTk4EqHcje1ptJjfZi1YDv5KbhVJ/d3P7T/nAXua2VmDu+AKDX5VTdFfZf48nDkWB2TKYt0DrCSa+3wg==
+
+seroval@^1.8.3:
+  version "1.9.11"
+  resolved "https://registry.yarnpkg.com/seroval/-/seroval-1.9.11.tgz#2124a7aa3faae2a2d91a6ee8c99bfb51a0eb454b"
+  integrity sha512-SbDssz7shNyIpdgiXXoiJnnYhM20KZwtpcTmBHi0HeKfya/tZp7W37vKWZR8r6s+C9Poz8bf4jSkRFAuFZLMyQ==
 
 seroval@~1.6.11:
   version "1.6.12"
