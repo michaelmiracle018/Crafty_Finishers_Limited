@@ -1414,12 +1414,12 @@
   dependencies:
     "@tanstack/query-devtools" "5.109.0"
 
-"@tanstack/react-query@5.108.11":
-  version "5.108.11"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.11.tgz#db3621d6a799f76ce2333f5c2a5932c39c2662fe"
-  integrity sha512-ehgquVaqgCi8s+HfFvqKx/EZkiO3+RdO969OsdRI5EyIN1jiHXRGymWcGyOapIaP+573eNsqOaNwzprciAKJNg==
+"@tanstack/react-query@5.109.0":
+  version "5.109.0"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.109.0.tgz#c52412f98200006ba125d2b2c7da73012da8243e"
+  integrity sha512-qjyRLMe2kAm2yfoKdj+epKcQ/OcFggVDvDAr1MHxrOnoRKTx9oHqdynnVXjuIG8NsP861td1QvwD4OTesUSdwg==
   dependencies:
-    "@tanstack/query-core" "5.108.11"
+    "@tanstack/query-core" "5.109.0"
 
 "@tanstack/react-router-devtools@1.167.7":
   version "1.167.7"
