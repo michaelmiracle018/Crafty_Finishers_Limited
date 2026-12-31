@@ -37,11 +37,11 @@
   },
   "devDependencies": {
     "@iconify-json/logos": "1.2.21",
-    "@iconify-json/lucide": "1.2.169",
+    "@iconify-json/lucide": "1.2.170",
     "@jimmy.codes/eslint-config": "9.0.0",
     "@jimmy.codes/prettier-config": "2.1.2",
     "@playwright/test": "1.66.1",
-    "@tanstack/react-query-devtools": "5.108.11",
+    "@tanstack/react-query-devtools": "5.109.0",
     "@tanstack/react-router-devtools": "1.167.7",
     "@tanstack/router-vite-plugin": "1.167.53",
     "@total-typescript/ts-reset": "0.6.1",
