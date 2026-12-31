@@ -705,10 +705,10 @@
   dependencies:
     "@iconify/types" "*"
 
-"@iconify-json/lucide@1.2.169":
-  version "1.2.169"
-  resolved "https://registry.yarnpkg.com/@iconify-json/lucide/-/lucide-1.2.169.tgz#2d9700a49699b70a268a3c8a1eae4f38b932035b"
-  integrity sha512-GnhLzCgHttslo1V6BpHHDVh12jlEoG0xkpSxrCjMU4k3iJBBeWrOudNNgc6xmfDZ3NDc8LSy2kOrsGmwNgI9TQ==
+"@iconify-json/lucide@1.2.170":
+  version "1.2.170"
+  resolved "https://registry.yarnpkg.com/@iconify-json/lucide/-/lucide-1.2.170.tgz#75f43dfb43e5018c69868af71895b8ad89e310c2"
+  integrity sha512-IgddReMgIS5/i16aP+ZEgSMHIbP4Vdzl3QBLuCygEykxo5fgz4xW/t/0Rf/Ny76vOSkkSM3DG3Un+tSXw+EVgQ==
   dependencies:
     "@iconify/types" "*"
 
@@ -1386,33 +1386,33 @@
   resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.11.tgz#cab0d35c545ffa898a266514797224b5795c549a"
   integrity sha512-+sNEl9tmsH9Zb2uQYH72ykLzINthofxFpaJP0F4vXpER7ok+EDXeJDq4bv50rMEpADd/RsTWuVkFecUOmnfbhQ==
 
-"@tanstack/query-core@5.108.11":
-  version "5.108.11"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.11.tgz#cab0d35c545ffa898a266514797224b5795c549a"
-  integrity sha512-+sNEl9tmsH9Zb2uQYH72ykLzINthofxFpaJP0F4vXpER7ok+EDXeJDq4bv50rMEpADd/RsTWuVkFecUOmnfbhQ==
+"@tanstack/query-core@5.109.0":
+  version "5.109.0"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.109.0.tgz#d74da7f6abb4a2fd6db22da808184b7e08db9e3e"
+  integrity sha512-D4HU6uqb2+PQfew0sr2nPJNrN3r10DNohrrlRoqaPXu8UznIt0VlIpfVRAlihfnmt3J0clIc/inD5qja5c2Weg==
 
-"@tanstack/query-devtools@5.108.11":
-  version "5.108.11"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-devtools/-/query-devtools-5.108.11.tgz#39b9cc1a929066cf8c9aec1f660a502113388b21"
-  integrity sha512-k8X53I0Es++WUJp/Ph7CapX3tyrBhzPuTLvkAiNVXfGs6g/wYpBjVwO+HI4OjTAmMX07x86YChYRs1VaUN/bew==
+"@tanstack/query-devtools@5.109.0":
+  version "5.109.0"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-devtools/-/query-devtools-5.109.0.tgz#d24f68136fcacfd2ee740eccf9f9640ee0609471"
+  integrity sha512-AUbTv4lO05pMOM1To6JqVxwx5Zp0BbWnFwvTSk+dlRjMASrdok8ZQJAFlfBqmcRZDuxWjih9mE9835IeOjiOCw==
   dependencies:
     "@kobalte/core" "^0.13.14"
     "@solid-primitives/keyed" "^1.5.3"
     "@solid-primitives/resize-observer" "^2.2.0"
     "@solid-primitives/storage" "^1.3.11"
     "@tanstack/match-sorter-utils" "^9.1.2"
-    "@tanstack/query-core" "5.108.11"
+    "@tanstack/query-core" "5.109.0"
     "@tanstack/solid-virtual" "^3.13.52"
     solid-js "^1.9.21"
     solid-transition-group "^0.2.3"
     superjson "^2.2.6"
 
-"@tanstack/react-query-devtools@5.108.11":
-  version "5.108.11"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query-devtools/-/react-query-devtools-5.108.11.tgz#6c9598cfc2c15094bcd05a21dfa7962377de12d4"
-  integrity sha512-WDRXuSAoGJWqYEIqscLFROpbHYC8sLsUeVyIzamhX6+19ui9sdEaIsDQ06P4EephzDRwvAI8iBdAn5lNLXNNAg==
+"@tanstack/react-query-devtools@5.109.0":
+  version "5.109.0"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query-devtools/-/react-query-devtools-5.109.0.tgz#045a168c4d58c75aeb025ef054a05db7c05bc9be"
+  integrity sha512-rZWuEE4fLYPCuaXtgs6AXsnyq3Pqc7wiwsRSfSbYkvmXMdp3TdB7OtMcryLFS1ML0/tDQn4D/HyDnC49KxqD0Q==
   dependencies:
-    "@tanstack/query-devtools" "5.108.11"
+    "@tanstack/query-devtools" "5.109.0"
 
 "@tanstack/react-query@5.108.11":
   version "5.108.11"
