@@ -26,7 +26,7 @@
     "vite": "npm:rolldown-vite@7.1.0"
   },
   "dependencies": {
-    "@tanstack/react-query": "5.108.11",
+    "@tanstack/react-query": "5.109.0",
     "@tanstack/react-router": "1.172.1",
     "framer-motion": "^15.0.3",
     "react": "19.3.1",
