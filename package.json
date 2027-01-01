@@ -60,7 +60,7 @@
     "knip": "6.59.0",
     "lefthook": "2.3.3",
     "prettier": "^3.10.3",
-    "turbo": "2.11.17",
+    "turbo": "2.11.18",
     "typescript": "5.9.3",
     "vite": "npm:rolldown-vite@7.1.0",
     "vite-tsconfig-paths": "6.1.1",
